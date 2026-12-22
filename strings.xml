@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">ScrollTracker</string>
+    <string name="accessibility_description">Counts feed scroll events in TikTok, Instagram and YouTube. It does not read screen content or collect personal data.</string>
+</resources>
